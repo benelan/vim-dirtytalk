@@ -399,6 +399,7 @@ Bricks
 British
 Broadcom
 Browser
+Browserslist
 Bruno
 Buddy
 Budget
@@ -2169,6 +2170,7 @@ OpenTelemetry
 OpenText
 OpenTofu
 OpenVPN
+OpenVSX
 OpenWrt
 OpenZFS
 OpenZeppelin
@@ -2654,6 +2656,7 @@ S7
 SAP
 SCM
 SCP
+SDK
 SEAT
 SEPA
 SFML
@@ -3563,6 +3566,7 @@ electron-builder
 elementary
 esbuild
 etcd
+eve
 figshare
 fish
 foobar2000

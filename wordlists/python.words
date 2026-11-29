@@ -106,6 +106,7 @@ iterator
 key
 keyword
 lambda
+lazy
 lexical
 library
 list
