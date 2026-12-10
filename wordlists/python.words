@@ -3,9 +3,11 @@
 # Python-related vocabulary
 API
 BDFL
+CPU-bound
 CPython
 EAFP
 GIL
+I,O-bound
 IDLE
 LBYL
 MRO
